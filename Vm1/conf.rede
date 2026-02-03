@@ -1,0 +1,11 @@
+VM1
+nano /etc/network/interfaces
+# Interface NAT (Internet)
+ auto enp0s3
+ iface enp0s3 inet dhcp 
+# Interface Rede Interna (LAN) 
+auto enp0s8 iface 
+enp0s8 inet static
+         address 192.168.1.1
+         netmask 255.255.255.0 
+         broadcast 192.168.1.255

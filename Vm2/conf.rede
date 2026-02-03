@@ -1,0 +1,7 @@
+VM2
+auto enp0s3auto
+iface enp0s3 inet static
+    address 192.168.1.10
+    netmask 255.255.255.0
+    gateway 192.168.1.1
+    dns-nameservers 8.8.8.8
